@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="negro">#08070D</color>
+
+    <!-- combinacion 2-->
+    <color name="azul">#037BDB</color>
+    <color name="blanco_humo">#D3D9D2</color>
+    <color name="blanco2">#FBFEFF</color>
+</resources>

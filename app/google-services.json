@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264892213112",
+    "project_id": "apu-chipao-lamay-5b16d",
+    "storage_bucket": "apu-chipao-lamay-5b16d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264892213112:android:0230a609adf8dcc7878a8d",
+        "android_client_info": {
+          "package_name": "com.example.apuchipao_lamay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXGLN7hUed8r6VDD_AxTub3p_6Ag1dZwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
